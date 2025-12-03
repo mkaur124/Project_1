@@ -28,7 +28,7 @@ gem "solid_cache"
 gem "solid_queue"
 gem "solid_cable"
 
-gem 'faker', '~> 3.0'
+gem 'faker', '~> 3.5'
 gem 'kaminari'
 
 # Reduces boot times through caching; required in config/boot.rb
